@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "IITM AI Helper",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.onlinedegree.iitm.ac.in/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

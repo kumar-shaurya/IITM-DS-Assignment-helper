@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 350px; padding: 15px; font-family: sans-serif; background: #f9f9f9; }
+    .btn { width: 100%; padding: 12px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; margin-bottom: 10px; }
+    #copyBtn { background: #2196F3; color: white; }
+    #applyBtn { background: #4CAF50; color: white; }
+    #status { font-size: 12px; text-align: center; margin-bottom: 10px; font-weight: bold; }
+    textarea { width: 100%; height: 60px; padding: 5px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <button id="copyBtn" class="btn">1. COPY PROMPT</button>
+  <div id="status">Ready</div>
+  <textarea id="aiInput" placeholder="Paste AI reply here..."></textarea>
+  <button id="applyBtn" class="btn">2. AUTO-CLICK</button>
+  <script src="popup.js"></script>
+</body>
+</html>
